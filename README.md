@@ -1,37 +1,33 @@
-# Aptoswap
+# AptosLiquidity
 
-### 📖 Contents
+## Contents
+- `pool.move`: Core liquidity pool implementation.
+- `pool_test.move`: Test cases and back-testing for the pool.
+- `utils.move`: Utility functions and helpers.
 
-- `pool.move`: The core implementation for Aptoswap.
-- `pool_test.move`: The test case and back-testing for `pool.move`.
-- `utils.move`: Useful utilities for Aptoswap.  
+## Getting Started
 
-## 🏃 Getting Started
-
-- Clone the repo:
-
-```shell
-git clone git@github.com:vividnetwork/aptoswap.git
+Clone the repository:
+```bash
+git clone git@github.com:xerion0712/aptosliquidity.git
 ```
 
-- Update the submodule of `aptos-core`:
-
-```shell
+Update submodules:
+```bash
 git submodule update --init --recursive
 ```
 
-- Run test cases (make sure your `aptos` command line is compatiable with the `aptos-core` in `submodules`):
-
-```
+Run test suite:
+```bash
 aptos move test
 ```
 
-- Compile the module:
-
-```shell
-# Initialize the ./.aptos
+Compile the module:
+```bash
 aptos init
-# Compile
-aptos move compile --named-addresses Aptoswap=default --save-metadata
+aptos move compile --named-addresses AptosLiquidity=default --save-metadata
 ```
 
+## Requirements
+- Ensure your Aptos CLI is compatible with the submodule's aptos-core version
+- Rust and Move programming language environment setup
